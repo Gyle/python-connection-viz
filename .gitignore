@@ -48,6 +48,21 @@ htmlcov/
 data/
 !data/.gitkeep
 
+# Terraform
+*.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate.backup
+terraform.tfstate.*.backup
+
+# AWS
+.aws/
+aws.json
+credentials.json
+*.pem
+
 # Misc
 .DS_Store
 .env.local

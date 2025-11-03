@@ -1,0 +1,5 @@
+# Copy this file to terraform.tfvars and update the values
+environment = "dev"
+aws_region  = "us-east-1"
+database_url = "your-database-url-here"  # e.g., "postgresql://user:pass@host:5432/dbname"
+secret_key = "your-secret-key-here"      # Generate a secure random key
