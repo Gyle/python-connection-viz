@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connection Tree Visualization</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>My Connections Tree</h1>
+        <div class="main-layout">
+            <div id="addNodeForm" class="form-container">
+                <h3>Add New Connection</h3>
+                <form id="newNodeForm">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="classification">Type:</label>
+                        <select id="classification" name="classification" required>
+                            <option value="family">Family</option>
+                            <option value="friend">Friend</option>
+                            <option value="work">Work</option>
+                            <option value="connection">Connection</option>
+                            <option value="family_friend">Family Friend</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="parent_search">Connected to:</label>
+                        <div id="parent_search_container" style="position: relative;">
+                            <!-- Search input and results will be added dynamically -->
+                        </div>
+                        <input type="hidden" id="parent_id" name="parent_id" required>
+                    </div>
+                    <button type="submit" class="submit-btn">Add Connection</button>
+                </form>
+            </div>
+            <div id="visualization"></div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/visualization.js') }}"></script>
+</body>
+</html>
